@@ -69,7 +69,7 @@ http://127.0.0.1:5000
 Through this project, users can understand:
 
 * Virtual memory
-* Page faults and page hits
+* Page faults and page hits  
 * Page replacement
 * FIFO page replacement
 * LRU page replacement
