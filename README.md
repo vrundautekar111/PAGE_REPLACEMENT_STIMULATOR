@@ -1,5 +1,5 @@
 # PAGE_REPLACEMENT_STIMULATOR
-# Page Replacement Simulator  
+# Page Replacement Simulator   
 
 
 
