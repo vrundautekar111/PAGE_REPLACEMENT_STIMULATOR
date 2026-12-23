@@ -11,7 +11,7 @@ The simulator allows users to enter a reference string, select the number of mem
 
 ## Algorithms Implemented    
 
-
+ 
 
 * **FIFO (First-In, First-Out)** – Replaces the page that has been in memory for the longest time. 
 * **LRU (Least Recently Used)** – Replaces the page that has not been used for the longest period. 
